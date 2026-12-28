@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "org.hildegarde.organiste",
+      "sha256_cert_fingerprints": ["42:46:0C:36:2A:44:AE:59:DB:20:D2:7B:CB:01:6A:7E:8E:09:B8:BA:EB:95:B7:54:4D:4E:87:F7:B5:64:79:DB"]
+    }
+  }
+]
