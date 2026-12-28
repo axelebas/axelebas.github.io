@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ouvrir dans Hildegarde</title>
+<style>body{font-family:sans-serif;max-width:32em;margin:3em auto;padding:0 1em;text-align:center}
+a{display:inline-block;margin:1em;padding:.8em 1.5em;border-radius:2em;background:#6b2737;color:#fff;text-decoration:none}</style>
+</head>
+<body>
+<h1>Hildegarde</h1>
+<p>Ce lien ouvre un office sur une tablette ou un téléphone Android où Hildegarde est installée.<br>
+<em>This link opens a service in Hildegarde on an Android device.</em></p>
+<a id="open" hidden>Ouvrir dans Hildegarde / Open in Hildegarde</a>
+<script>
+var u = new URLSearchParams(location.search).get("u") || "";
+if (/^[0-9a-f]{32}$/.test(u)) {
+  var a = document.getElementById("open");
+  a.href = "intent://office/" + u + "#Intent;scheme=hildegarde;package=org.hildegarde.organiste;end";
+  a.hidden = false;
+}
+</script>
+</body>
+</html>
